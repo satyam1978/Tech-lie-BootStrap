@@ -1,0 +1,90 @@
+#navbar{
+    box-shadow: 0 0 8px #868686;
+}
+
+#nv li:hover{
+    background: white;
+    border-radius: 5px;
+    transition: .3s;
+}
+
+#nv li a:hover{
+    color: #080808 !important;
+    transition: .3s ease-in;
+}
+
+#icon{
+    cursor: pointer;
+}
+
+ #fac:hover{
+    color: rgb(0, 60, 255) !important;
+}
+
+#twit:hover{
+    color: rgb(0, 162, 255) !important;
+}
+
+#ig:hover{
+    color: rgb(255, 0, 200) !important;
+}
+
+#serv_row .col-md-3{
+    border: .3px solid #ccc;
+    border-radius: 20px;
+    margin: .5rem;
+    box-shadow: 0 0 5px  #0f0f0f;
+}
+#serv_row .col-md-3:hover{
+    transform: translateX(-10%);
+    transition: .3s ease-in-out;
+    box-shadow: 0 0 10px rgb(139, 139, 139);
+}
+
+#serv_row{
+  justify-content: space-evenly;
+}
+
+.col-md-3 span{
+    border: .3rem solid #080808;
+    border-radius: 50%;
+    font-size: 2rem;
+    color: rgb(0, 119, 255);
+}
+
+#user{
+    font-size: 3rem;
+    margin: .8rem;
+    border: .3rem solid rgb(4, 186, 247);
+    border-radius: 50%;
+    color: white;
+}
+ #prv, #nxt{
+    color: #fdfdfd !important;
+    text-decoration: none;
+    font-size: 2rem;
+ }
+
+ .row .col-md-4 .card{
+    box-shadow: 0 0 8px  #0f0f0f;
+    margin: .5rem;
+ }
+
+ .row .col-md-4 .card:hover,#contact .col-md-3:hover{
+    transform: translateY(-10%);
+    transition: .3s ease-in-out;
+    box-shadow: 0 0 10px rgb(0, 238, 255);
+
+ }
+
+ #contact .col-md-3{
+     box-shadow: 0 0 8px  #0f0f0f;
+     margin: .5rem;
+ }
+
+ #foot{
+    display: block;
+     text-align: center;
+ }
+ 
+

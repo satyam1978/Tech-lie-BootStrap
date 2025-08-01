@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  <link rel="stylesheet" href="project.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+</head>
+
+<body>
+  <nav class="navbar navbar-expand-md  fixed-top bg-primary" id="navbar">
+    <a href="" class="navbar-brand ms-4 text-white fs-4">Tech-Lie</a>
+    <span class="navbar-toggler me-3 text-white" data-bs-toggle="collapse" data-bs-target="#menu">&#9776;</span>
+    <div class="collapse navbar-collapse" id="menu">
+      <ul class="navbar-nav ms-5" id="nv">
+        <li class="nav-item"><a href="" class="nav-link active text-white ">Home</a></li>
+        <li class="nav-item"><a href="#service" class="nav-link text-white">Service</a></li>
+        <li class="nav-item"><a href="#client" class="nav-link text-white">Clients</a></li>
+        <li class="nav-item"><a href="#price" class="nav-link text-white">Pricing</a></li>
+        <li class="nav-item"><a href="#contact" class="nav-link text-white">Contact</a></li>
+      </ul>
+      <span class="ms-auto me-5 px-4" id="icon">
+        <i class="fa fa-facebook px-2 text-white" aria-hidden="true" id="fac"></i>
+        <i class="fa fa-twitter px-2 text-white" aria-hidden="true" id="twit"></i>
+        <i class="fa fa-instagram px-2 text-white" aria-hidden="true" id="ig"></i>
+      </span>
+    </div>
+  </nav>
+
+  <!-- Home Page -->
+
+  <div class="p-5  bg-white text-center mt-5 pb-0 mb-0" id="home">
+    <div class="container py-5 " id="content">
+      <h1 class="display-5 fw-bold animate__animated animate__slideInDown">Welcome to My Website</h1>
+      <p class="text-center fs-5 text-secondary animate__animated animate__slideInDown ">Lorem ipsum dolor sit amet
+        consectetur adipisicing elit. Saepe corporis unde recusandae praesentium excepturi impedit explicabo dolor nihil
+        commodi maiores. Quis ea veritatis ipsa laboriosam consequuntur eveniet error provident dolorum.</p>
+      <button class="btn btn-primary btn-white animate__animated animate__pulse animate__infinite ">Get Started</button>
+    </div>
+    <img src="1.png" alt="" class=" img-fluid animate__animated animate__slideInUp pb-5">
+  </div>
+
+  <!-- Service Page -->
+  <div class="  bg-light text-center p-5 " id="service">
+    <div class="container py-5 " id="content">
+      <h1 class="display-5">Services</h1>
+      <div class="row p-4 " id="serv_row">
+        <div class="col-md-3 p-2 pt-2 wow animate__animated animate__slideInLeft">
+          <span><i class="fa fa-mobile p-3" aria-hidden="true"></i></span>
+          <h3 class="p-2">App Development</h3>
+          <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Ipsum ullam in praesentium autem harum iusto, eos
+            repellat quidem quae voluptatibus?</p>
+        </div>
+
+        <div class="col-md-3 p-2 pt-3 wow animate__animated animate__slideInDown">
+          <span><i class="fa fa-desktop p-2" aria-hidden="true"></i></i></span>
+          <h3 class="p-2">Web Development</h3>
+          <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Ipsum ullam in praesentium autem harum iusto, eos
+            repellat quidem quae voluptatibus?</p>
+        </div>
+
+        <div class="col-md-3 p-2 pt-3 wow animate__animated animate__slideInRight">
+          <span><i class="fa fa-pencil-square-o p-2" aria-hidden="true"></i></span>
+          <h3 class="p-2">Graphic Design</h3>
+          <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Ipsum ullam in praesentium autem harum iusto, eos
+            repellat quidem quae voluptatibus?</p>
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- Client Page -->
+  <div class="  bg-primary text-center p-5 " id="client">
+    <div class="container py-5 " id="content">
+      <h1 class="display-5 text-white display-5">Clients</h1>
+
+      <div id="slider" class="carousel slide animate__animated animate__fadeIn" data-bs-ride="carousel"
+        data-bs-interval="3000">
+        <div class="carousel-inner p-5 ">
+          <div class="carousel-item active">
+            <i class="fa fa-user px-3 py-2" aria-hidden="true" id="user"></i>
+            <h4 class="text-white">Smith</h4>
+            <p class="text-white">Lorem ipsum dolor sit amet consectetur adipisicing elit. Velit, deleniti.</p>
+            <span id="icon">
+              <i class="fa fa-facebook px-2 text-white" aria-hidden="true" id="fac"></i>
+              <i class="fa fa-twitter px-2 text-white" aria-hidden="true" id="twit"></i>
+              <i class="fa fa-instagram px-2 text-white" aria-hidden="true" id="ig"></i>
+            </span>
+          </div>
+
+          <div class="carousel-item">
+            <i class="fa fa-user px-3 py-2" aria-hidden="true" id="user"></i>
+            <h4 class="text-white">john Cario</h4>
+            <p class="text-white">Lorem ipsum dolor sit amet consectetur adipisicing elit. Velit, deleniti.</p>
+            <span id="icon">
+              <i class="fa fa-facebook px-2 text-white" aria-hidden="true" id="fac"></i>
+              <i class="fa fa-twitter px-2 text-white" aria-hidden="true" id="twit"></i>
+              <i class="fa fa-instagram px-2 text-white" aria-hidden="true" id="ig"></i>
+            </span>
+          </div>
+
+          <div class="carousel-item">
+            <i class="fa fa-user px-3 py-2" aria-hidden="true" id="user"></i>
+            <h4 class="text-white">Marry Son</h4>
+            <p class="text-white">Lorem ipsum dolor sit amet consectetur adipisicing elit. Velit, deleniti.</p>
+            <span id="icon">
+              <i class="fa fa-facebook px-2 text-white" aria-hidden="true" id="fac"></i>
+              <i class="fa fa-twitter px-2 text-white" aria-hidden="true" id="twit"></i>
+              <i class="fa fa-instagram px-2 text-white" aria-hidden="true" id="ig"></i>
+            </span>
+          </div>
+        </div>
+
+        <a href="#slider" class="carousel-control-prev" role="button" data-bs-slide="prev" id="prv">
+          <i class="fa fa-chevron-left" aria-hidden="true"></i>
+        </a>
+
+        <a href="#slider" class="carousel-control-next" role="button" data-bs-slide="next" id="nxt">
+          <i class="fa fa-chevron-right" aria-hidden="true"></i>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Pricing Page -->
+  <div class="  bg-white text-center p-5 mb-0 " id="price">
+    <div class="container " id="content">
+      <h1 class=" display-5 p-4">Pricing</h1>
+
+      <div class="row p-5 ">
+        <div class="col-md-4">
+          <div class="card wow animate__animated animate__rotateInUpLeft">
+            <div class="card-body">
+              <h2 class="card-title">Starter</h2>
+              <hr>
+              <h3>$50 /Month</h3>
+              <hr>
+              <span>Single Product</span>
+              <hr>
+              <span>No Maintence</span>
+              <hr>
+              <span>One time Support</span>
+              <hr>
+              <span>No future updates</span>
+              <hr>
+              <button class="btn btn-primary">By Now!</button>
+            </div>
+          </div>
+        </div>
+
+
+
+        <div class="col-md-4 ">
+          <div class="card bg-warning wow animate__animated animate__rotateInDownLeft">
+            <div class="card-body">
+              <h2 class="card-title">Premium</h2>
+              <hr>
+              <h3>$150 /Month</h3>
+              <hr>
+              <span>Single Product</span>
+              <hr>
+              <span>No Maintence</span>
+              <hr>
+              <span>One time Support</span>
+              <hr>
+              <span>No future updates</span>
+              <hr>
+              <button class="btn btn-primary">By Now!</button>
+            </div>
+          </div>
+        </div>
+
+
+
+        <div class="col-md-4 ">
+          <div class="card bg-danger  wow animate__animated animate__rotateInUpRight">
+            <div class="card-body">
+              <h2 class="card-title">Bussiness</h2>
+              <hr>
+              <h3>$100 /Month</h3>
+              <hr>
+              <span>Single Product</span>
+              <hr>
+              <span>No Maintence</span>
+              <hr>
+              <span>One time Support</span>
+              <hr>
+              <span>No future updates</span>
+              <hr>
+              <button class="btn btn-primary">By Now!</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- Contact Page -->
+
+  <div class="  bg-secondary p-5 " id="contact">
+    <div class="container " id="content">
+      <h1 class=" display-5 p-3 text-white text-center">Contact Us</h1>
+      <div class="row p-4 d-flex justify-content-center" id="contact">
+        <div class="col-md-3 border bg-light p-4 rounded mx-4 wow animate__animated animate__slideInRight">
+          <form>
+            <div class="form-group my-2">
+              <label for="name">Enter your name</label>
+              <input type="text" class="form-control" name="name" id="name">
+              <small class="form-text text-muted">I'll never share your email.</small>
+            </div>
+            <div class="form-group my-2">
+              <label for="pho">Enter your Phone No.</label>
+              <input type="tel" class="form-control" name="phone" id="pho">
+              <small class="form-text text-muted">I'll never share your phone no.</small>
+            </div>
+            <div class="form-group my-2">
+              <textarea name="msg" id="msg" class="form-control"></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary px-3">Send</button>
+          </form>
+        </div>
+
+        <div class="col-md-3 border bg-white p-5 rounded mx-4 wow animate__animated animate__slideInUp">
+          <address>
+            <strong>Location:</strong>
+            Va 15/56 Gurgaon Hawali<br><br>
+            <strong>District:</strong>
+            Patna <br><br>
+            <strong>Pincode:</strong>
+            231056<br><br>
+            <strong>State:</strong>
+            Bihar <br><br>
+          </address>
+        </div>
+
+        <div class="col-md-3 border bg-white p-4  rounded mx-4 wow animate__animated animate__slideInLeft">
+          <address>
+            <strong>Phone No:</strong>
+            91+ 9616XXXXXx<br><br>
+            <strong>Email:</strong>
+            example@gmail.com <br><br>
+            <strong>Instagram:</strong>
+            @123_sad<br><br>
+            <strong>Facebook:</strong>
+            @dasada_12 <br><br>
+          </address>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <Footer class="p-5 bg-dark">
+    <div class="container pt-3" id="ter">
+    <Span class="footer p-3 text-white border m-3">Tech-lie</span>
+      <h4 class="text-primary mt-4">Thank you!</h4>
+      <span id="foot">
+      <span class="text-light">Developed By Royd </span>
+      <span class="text-light">All Right&copy; Reserved BY UDAMA</span>
+      </span>
+      </div>
+      
+  </Footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+ <script src="wow.min.js"></script>
+  <script>
+    new WOW().init();
+  </script>
+</body>
+
+</html>
